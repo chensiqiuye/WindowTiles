@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.lnk
+*.exe
+*.pdb
+layout.xml
+launch.xml
