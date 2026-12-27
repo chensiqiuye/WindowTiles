@@ -546,6 +546,7 @@ partial class Desk : Window
         }
         await System.Threading.Tasks.Task.Delay(250, token);
         await PlaceTargets(targets, token);
+        UpdateCloseButton(running);
         int count = 0;
         foreach (var p in targets)
         {

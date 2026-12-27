@@ -514,6 +514,7 @@ partial class Desk : Window
     }
     void Bind(int unused)
     {
+        UpdateCloseButton(running);
         rows.Children.Clear();
         var matched = new HashSet<IntPtr>();
         foreach (var s in slots)

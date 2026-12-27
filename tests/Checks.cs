@@ -36,8 +36,14 @@ partial class Desk
 class Checks
 {
     [STAThread]
-    static void Main()
+    static void Main(string[] args)
     {
+        if (args.Contains("--samples"))
+        {
+            Desk.DemoWindows();
+            return;
+        }
         Desk.CheckMatching();
+        Desk.TestClose();
     }
 }

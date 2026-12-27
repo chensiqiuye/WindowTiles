@@ -157,6 +157,7 @@ partial class Desk : Window
         };
         Get<Button>("mini").Click += (o, e) => WindowState = WindowState.Minimized;
         Get<Button>("quit").Click += (o, e) => Close();
+        InitCloseButton();
         Click("save", Save);
         Click("apply", () => Apply());
         Click("read", () =>

@@ -210,6 +210,7 @@ partial class Desk : Window
         }
         AlignEdges(targets);
         await System.Threading.Tasks.Task.Delay(200, token);
+        RememberPlacements(targets);
         if (hasDevices)
             MinimizeManager();
     }
@@ -360,6 +361,7 @@ partial class Desk : Window
             {
                 await System.Threading.Tasks.Task.Delay(180);
                 await PlaceTargets(targets, System.Threading.CancellationToken.None);
+                UpdateCloseButton(all);
                 foreach (var pair in targets)
                     if (!CloseEnough(pair.Key, pair.Value))
                     {
